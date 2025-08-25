@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chin Chin's Unit Converter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef7fb;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .signature {
+      text-align: center;
+      color: #888;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .converter-box {
+      background-color: #ffffff;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+    }
+
+    button {
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #005fa3;
+    }
+
+    p {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .back-btn {
+      display: block;
+      width: fit-content;
+      margin: 30px auto 0;
+      padding: 10px 18px;
+      background-color: #0077cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: background 0.3s;
+      text-align: center;
+    }
+
+    .back-btn:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <h1>Chin Chin's Unit Converter</h1>
+  <p class="signature">Made with 💛 by Chin Chin</p>
+
+  <div class="converter-box">
+    <label for="lengthInput">Length (Meters):</label>
+    <input type="number" id="lengthInput" placeholder="Enter meters">
+    <p id="lengthResult">Result: (JS required)</p>
+  </div>
+
+  <div class="converter-box">
+    <label for="tempInput">Temperature (Celsius):</label>
+    <input type="number" id="tempInput" placeholder="Enter °C">
+    <p id="tempResult">Result: (JS required)</p>
+  </div>
+
+  <div class="converter-box">
+    <label for="areaInput">Area (Square Meters):</label>
+    <input type="number" id="areaInput" placeholder="Enter m²">
+    <p id="areaResult">Result: (JS required)</p>
+  </div>
+
+  <a href="index.html" class="back-btn">⬅ Back to Main Page</a>
+</body>
+</html>
